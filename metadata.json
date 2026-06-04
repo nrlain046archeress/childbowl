@@ -1,0 +1,6 @@
+{
+  "name": "ChildBowl",
+  "description": "A personalized mobile-first platform for parents to track child growth, generate age-specific meal plans, and overcome picky eating with AI-powered suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
